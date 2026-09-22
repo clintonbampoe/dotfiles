@@ -14,8 +14,7 @@
             "type": "battery",
             "format": "{/4}{-}{/}{4}{?5} [{5}]{?}"
         },
-        "break",
-        "packages",
+        "break", "packages",
         "shell",
         "display",
         "terminal",
