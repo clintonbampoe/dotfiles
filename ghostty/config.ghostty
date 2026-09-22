@@ -1,0 +1,23 @@
+# config.ghostty
+
+font-family = AdwaitaMono Nerd Font
+theme = Catppuccin Mocha
+
+font-feature = liga 
+font-feature = calt
+
+# background-opacity = 0.90
+# background-blur = 10
+
+window-decoration = auto
+gtk-titlebar = false 
+gtk-titlebar-hide-when-maximized = true
+window-padding-x = 4
+window-padding-y = 5
+window-padding-balance = true
+window-padding-color = background
+
+window-width = 132 
+window-height = 38
+desktop-notifications = true
+progress-style = true
