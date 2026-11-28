@@ -1,0 +1,221 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run `zed: open default settings` from the
+// command palette (cmd-shift-p / ctrl-shift-p)
+{
+  "cli_default_open_behavior": "existing_window",
+  "use_system_window_tabs": false,
+  "window_decorations": "client",
+  "bottom_dock_layout": "contained",
+  "tab_bar": {
+    "show_pinned_tabs_in_separate_row": false,
+    "show_tab_bar_buttons": true,
+    "show_nav_history_buttons": true,
+    "show": true
+  },
+  "debugger": {
+    "dock": "bottom",
+    "button": false
+  },
+  "diagnostics": {
+    "button": true
+  },
+  "terminal": {
+    "font_size": 17.0,
+    "font_family": "VictorMono Nerd Font",
+    "cursor_shape": "bar",
+    "button": false
+  },
+  "auto_update": false,
+  "file_types": {
+    "Nginx": ["**/nginx/*.conf", "**/sites-available/*", "**/sites-enabled/*"]
+  },
+  "file_scan_exclusions": [
+    "**/.git",
+    "**/.svn",
+    "**/.hg",
+    "**/CVS",
+    "**/.DS_Store",
+    "**/Thumbs.db",
+    "**/.classpath",
+    "**/.settings",
+    "**/bin",
+    "**/obj"
+  ],
+  "lsp": {
+    "vtsls": {
+      "settings": {
+        "typescript": {
+          "updateImportsOnFileMove": {
+            "enabled": "always"
+          }
+        },
+        "javascript": {
+          "updateImportsOnFileMove": {
+            "enabled": "always"
+          }
+        }
+      },
+      "enable_lsp_tasks": true
+    },
+    "yaml-language-server": {
+      "settings": {
+        "yaml": {
+          "schemaStore": {
+            "enable": false
+          },
+          "schemas": {
+            "https://schemastore.org": [
+              "datasources.yml",
+              "*datasources*.yaml",
+              "*datasources*.yml"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "buffer_line_height": "standard",
+  "code_lens": "off",
+  "inlay_hints": {
+    "enabled": false
+  },
+  "autosave": {
+    "after_delay": {
+      "milliseconds": 200
+    }
+  },
+  "tabs": {
+    "activate_on_close": "history",
+    "show_diagnostics": "all",
+    "file_icons": true,
+    "git_status": true
+  },
+  "title_bar": {
+    "open_menus_on_hover": true,
+    "button_layout": "platform_default",
+    "show_menus": false,
+    "show_user_picture": true,
+    "show_user_menu": true,
+    "show_sign_in": true,
+    "show_onboarding_banner": true,
+    "show_project_items": true,
+    "show_branch_name": true,
+    "show_branch_status_icon": false
+  },
+  "status_bar": {
+    "show_active_file": false,
+    "pending_keystrokes_indicator": true,
+    "cursor_position_button": false,
+    "active_language_button": true,
+    "line_endings_button": true,
+    "active_encoding_button": "non_utf8"
+  },
+  "git": { "inline_blame": { "enabled": false } },
+  "cursor_animation": {
+    "enabled": true
+  },
+  "ui_font_family": "Adwaita Sans",
+  "buffer_font_family": "VictorMono Nerd Font",
+  "auto_update_extensions": {
+    "csharp": false
+  },
+  "icon_theme": "Material Icon Theme",
+  "project_panel": {
+    "auto_reveal_entries": false,
+    "starts_open": false,
+    "diagnostic_badges": true,
+    "button": true,
+    "dock": "left"
+  },
+  "outline_panel": {
+    "button": false,
+    "dock": "left"
+  },
+  "collaboration_panel": {
+    "button": false,
+    "dock": "left"
+  },
+  "agent": {
+    "button": false,
+    "dock": "right",
+    "favorite_models": [],
+    "model_parameters": []
+  },
+  "git_panel": {
+    "show_count_badge": false,
+    "tree_view": true,
+    "file_icons": true,
+    "dock": "left"
+  },
+  "telemetry": {
+    "diagnostics": false,
+    "metrics": false,
+    "anthropic_retention": false
+  },
+  "session": {
+    "trust_all_worktrees": true
+  },
+  "vim_mode": false,
+  "base_keymap": "VSCode",
+  "ui_font_size": 16.0,
+  "buffer_font_size": 18.0,
+  "theme": {
+    "mode": "system",
+    "light": "One Light",
+    "dark": "Ayu Dark"
+  },
+  "languages": {
+    "CSharp": {
+      "format_on_save": "on",
+      "formatter": {
+        "external": {
+          "command": "/home/clint/.dotnet/tools/csharpier",
+          "arguments": ["format"]
+        }
+      }
+    },
+    "HTML": {
+      "formatter": "prettier",
+      "format_on_save": "on"
+    },
+    "CSS": {
+      "formatter": "prettier",
+      "format_on_save": "on"
+    },
+    "JavaScript": {
+      "formatter": "prettier",
+      "format_on_save": "on"
+    },
+    "TypeScript": {
+      "formatter": "prettier",
+      "format_on_save": "on"
+    },
+    "TSX": {
+      "formatter": "prettier",
+      "format_on_save": "on"
+    },
+    "JSON": {
+      "format_on_save": "on"
+    },
+    "JSONC": {
+      "format_on_save": "on"
+    },
+    "YAML": {
+      "format_on_save": "on"
+    },
+    "Nginx": {
+      "format_on_save": "on",
+      "formatter": {
+        "external": {
+          "command": "nginxfmt",
+          "arguments": ["-"]
+        }
+      }
+    }
+  }
+}

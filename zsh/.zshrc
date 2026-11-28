@@ -71,13 +71,10 @@ ZSH_THEME="bira"
 # Example format: plugins=(rails git textmate ruby lighthouse)
 # Add wisely, as too many plugins slow down shell startup.
 plugins=(
-	git
 	colored-man-pages
-	dotnet
+  docker
 	fzf
-	git-commit
 	sudo
-	themes
 	tmux
 )
 
@@ -108,20 +105,28 @@ source $ZSH/oh-my-zsh.sh
 # - $ZSH_CUSTOM/macos.zsh
 # For a full list of active aliases, run `alias`.
 #
-# Example aliases
-# alias zshconfig="mate ~/.zshrc"
+# Example aliases alias zshconfig="mate ~/.zshrc"
 # alias ohmyzsh="mate ~/.oh-my-zsh"
 
+alias srcsh='source ~/.zshrc'
 alias nv='nvim'
 alias drun='dotnet run'
 alias ff='fastfetch'
-alias update-fedora='sudo dnf update'
+alias update_fedora='sudo dnf update'
 alias cls='clear'
-alias start-postgres='sudo systemctl start postgresql.service'
-alias stop-postgres='sudo systemctl stop postgresql.service'
+alias start_postgres='sudo systemctl start postgresql.service'
+alias stop_postgres='sudo systemctl stop postgresql.service'
 
 export GOPATH=$HOME/go
 export DOTNETTOOLS=$HOME/.dotnet/tools
-export PATH=$PATH:$GOPATH:$DOTNETTOOLS:/bin
+export CARGOPATH=$HOME/.cargo/bin
+export PATH=$PATH:$GOPATH:$DOTNETTOOLS:$CARGOPATH:/bin
 
 export LS_COLORS="$(vivid generate catppuccin)"
+eval "$(zoxide init zsh)"
+
+# Created by `pipx` on 2026-10-14 09:09:58
+export PATH="$PATH:/home/clint/.local/bin"
+
+# opencode
+export PATH=/home/clint/.opencode/bin:$PATH
