@@ -116,11 +116,13 @@ alias update_fedora='sudo dnf update'
 alias cls='clear'
 alias start_postgres='sudo systemctl start postgresql.service'
 alias stop_postgres='sudo systemctl stop postgresql.service'
+alias zshrc='nv ~/.zshrc'
 
 export GOPATH=$HOME/go
 export DOTNETTOOLS=$HOME/.dotnet/tools
 export CARGOPATH=$HOME/.cargo/bin
 export PATH=$PATH:$GOPATH:$DOTNETTOOLS:$CARGOPATH:/bin
+# export MANWIDTH=100
 
 export LS_COLORS="$(vivid generate catppuccin)"
 eval "$(zoxide init zsh)"
