@@ -2,7 +2,7 @@
 
 # check if a project name was provided
 if [ -z "$1" ]; then
-  echo "Usage: gonew <Project-name>"
+  echo "Usage: go_new <Project-name>"
   exit 1
 fi
 
