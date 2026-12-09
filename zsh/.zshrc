@@ -118,6 +118,9 @@ alias start_postgres='sudo systemctl start postgresql.service'
 alias stop_postgres='sudo systemctl stop postgresql.service'
 alias zshrc='nv ~/.zshrc'
 
+# Create new go module
+alias go_new='bash ~/bin/gonew.sh'
+
 export GOPATH=$HOME/go
 export DOTNETTOOLS=$HOME/.dotnet/tools
 export CARGOPATH=$HOME/.cargo/bin
