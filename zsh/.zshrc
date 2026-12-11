@@ -72,7 +72,6 @@ ZSH_THEME="bira"
 # Add wisely, as too many plugins slow down shell startup.
 plugins=(
 	colored-man-pages
-  docker
 	fzf
 	sudo
 	tmux
@@ -112,11 +111,12 @@ alias srcsh='source ~/.zshrc'
 alias nv='nvim'
 alias drun='dotnet run'
 alias ff='fastfetch'
-alias update_fedora='sudo dnf update'
+alias update='sudo dnf update'
 alias cls='clear'
 alias start_postgres='sudo systemctl start postgresql.service'
 alias stop_postgres='sudo systemctl stop postgresql.service'
 alias zshrc='nv ~/.zshrc'
+alias nvimrc='nv ~/.config/nvim/'
 
 # Create new go module
 alias go_new='bash ~/bin/gonew.sh'

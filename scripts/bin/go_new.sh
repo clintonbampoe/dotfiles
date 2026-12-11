@@ -1,5 +1,6 @@
 #!/bin/bash
 
+# This script scaffolds a new go module
 # check if a project name was provided
 if [ -z "$1" ]; then
   echo "Usage: go_new <Project-name>"
